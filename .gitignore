@@ -1,0 +1,34 @@
+node_modules
+.next
+out
+dist
+build
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+src/server/data/admins.json
+src/server/data/packages.json
+src/server/data/hotels.json
+
+# Secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editor / tool folders
+.vscode
+.agents
+
+# Legacy static files (migrated into src/ + public/)
+/*.html
+/header.css
+/assets/
+/components/
+
+# Runtime uploads (folders are auto-created by the server)
+public/uploads/
